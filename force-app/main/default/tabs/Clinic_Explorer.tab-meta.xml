@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Recherche des cliniques et de leurs items pharmaceutiques.</description>
+    <label>Clinic Explorer</label>
+    <lwcComponent>clinicMasterDetail</lwcComponent>
+    <motif>Custom86: Red Cross</motif>
+</CustomTab>

@@ -1,0 +1,17 @@
+.sf/
+.sfdx/
+.git/
+.vscode/
+.idea/
+node_modules/
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.pfx
+*.jks
+__pycache__/
+.DS_Store
+Thumbs.db
+~$*

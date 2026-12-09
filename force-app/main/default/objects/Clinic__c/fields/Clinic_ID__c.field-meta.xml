@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Clinic_ID__c</fullName>
+    <description>Identifiant unique de la clinique.</description>
+    <displayFormat>CLI-{0000}</displayFormat>
+    <externalId>false</externalId>
+    <label>Clinic ID</label>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Gestion des cliniques et des items pharmaceutiques.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>ClinicDuMonde</label>
+    <navType>Standard</navType>
+    <tabs>Clinic__c</tabs>
+    <tabs>Supplier__c</tabs>
+    <tabs>Pharmaceutical_Item__c</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

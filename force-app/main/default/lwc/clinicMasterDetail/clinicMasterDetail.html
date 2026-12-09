@@ -1,0 +1,102 @@
+<template>
+    <lightning-card
+        title="ClinicDuMonde - Gestion des cliniques"
+        icon-name="standard:account">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-record-picker
+                label="Rechercher une clinique"
+                placeholder="Rechercher par nom..."
+                object-api-name="Clinic__c"
+                onchange={handleClinicChange}>
+            </lightning-record-picker>
+
+            <template lwc:if={clinicId}>
+
+                <div class="clinic-panel slds-m-top_medium">
+
+                    <lightning-record-view-form
+                        record-id={clinicId}
+                        object-api-name="Clinic__c">
+
+                        <div class="slds-grid slds-wrap">
+
+                            <div class="slds-col slds-size_1-of-1
+                                slds-medium-size_1-of-2">
+
+                                <lightning-output-field
+                                    field-name="Name">
+                                </lightning-output-field>
+
+                                <lightning-output-field
+                                    field-name="Clinic_ID__c">
+                                </lightning-output-field>
+
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-1
+                                slds-medium-size_1-of-2">
+
+                                <lightning-output-field
+                                    field-name="Other_Clinic_Details__c">
+                                </lightning-output-field>
+
+                                <lightning-output-field
+                                    field-name="Total_Pharmaceutical_Items__c">
+                                </lightning-output-field>
+
+                            </div>
+
+                        </div>
+
+                    </lightning-record-view-form>
+
+                </div>
+
+                <h2 class="slds-text-heading_medium
+                    slds-m-top_large slds-m-bottom_small">
+                    Items pharmaceutiques
+                </h2>
+
+                <template lwc:if={loading}>
+                    <lightning-spinner
+                        alternative-text="Chargement">
+                    </lightning-spinner>
+                </template>
+
+                <template lwc:if={errorMessage}>
+                    <div class="slds-text-color_error"
+                        role="alert">
+                        {errorMessage}
+                    </div>
+                </template>
+
+                <template lwc:if={hasItems}>
+                    <lightning-datatable
+                        key-field="id"
+                        data={items}
+                        columns={columns}
+                        hide-checkbox-column>
+                    </lightning-datatable>
+                </template>
+
+                <template lwc:elseif={showEmpty}>
+                    <p class="slds-text-color_weak">
+                        Aucun item pharmaceutique pour cette clinique.
+                    </p>
+                </template>
+
+            </template>
+
+            <template lwc:else>
+                <p class="slds-m-top_medium
+                    slds-text-color_weak">
+                    Selectionnez une clinique pour afficher ses items.
+                </p>
+            </template>
+
+        </div>
+
+    </lightning-card>
+</template>
